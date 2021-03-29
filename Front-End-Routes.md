@@ -1,0 +1,5 @@
+ - Login: */login*
+ - Sign-up: */signup*
+ - Home Page: */*
+ - Subscriptions: */subscriptions/:userId*
+ - Video: */video/:videoId*
