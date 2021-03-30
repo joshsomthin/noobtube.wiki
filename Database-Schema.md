@@ -7,21 +7,31 @@
 | email | string | not null, unique |
 | hashedPassword | string | not null |
 | createdAt | datetime 	| not null |
-| updatedAt | datetime 	| not null |
 
-* User can have many Videos
-* User can have many Likes
-* User can have many Subscribes
+* User can have many Channels
+* A user can have many subscriptions
+
+## Channel
+
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| user_id | string | not null, foreign key(user.id) |
+| createdAt | datetime 	| not null |
+
+* A channel can have many subscribers
+
 
 ## Subscribe
 
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| subscriberUser_id | integer | not null, foreign key(user.id) |
-| channelUser_id | integer | not null, foreign key(user.id) |
-| createdAt | datetime 	| not null |
-| updatedAt | datetime 	| not null |
+| user_id | integer | not null, foreign key(user.id) |
+| channel_id | integer | not null, foreign key(channel.id) |
+
+* A Subscription can have one user
+* A Subscription can have one channel
 
 
 ## Videos
@@ -37,7 +47,7 @@
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 
-* Videos belong to one User
+* Videos belong to one channel
 * Videos have one Video Info
 * Videos have one Game
 
@@ -47,8 +57,6 @@
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key|
 | game | string | not null |
-| tags | string | not null |
-
 
 * Game can have many Videos
 * Games can have many Game Tags
@@ -64,7 +72,7 @@
 | dislikes | integer | not null |
 | description | string | not null |
 | createdAt | datetime 	| not null |
-| updatedAt | datetime 	| not null |
+
 
 * Video info belongs to one video
 
