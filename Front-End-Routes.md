@@ -1,6 +1,7 @@
  - Login: */login*
  - Sign-up: */signup*
  - Home Page: */*
+ - Games: */games*
  - Games: */games/gameId*
  - Subscriptions: */subscriptions/:userId*
  - Video: */video/:videoId*
