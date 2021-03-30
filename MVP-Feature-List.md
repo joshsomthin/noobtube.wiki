@@ -16,6 +16,8 @@
 ## Subscriptions
  - As a user, I want to be able to subscribe to channels and receive their videos in a subscription box as they get released.
  - *Expected completion day - Day 6*
+
+## BONUS:
 ## Upload
  - As a user, I want to be able to upload a video to my channel so that others can view/subscribe to me
  - *Expected completion day - Day 7*
