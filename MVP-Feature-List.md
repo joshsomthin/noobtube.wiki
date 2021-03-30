@@ -10,6 +10,9 @@
 ## Videos
  - As a user, I want to be able to view videos that appear in my subscription box. Or from the home page.
  - *Expected completion day - Day 4.5*
+## Channels
+ - As a user, I want to be able to create a channel to upload videos.
+ - *Expected completion day - Day 6*
 ## Subscriptions
  - As a user, I want to be able to subscribe to channels and receive their videos in a subscription box as they get released.
  - *Expected completion day - Day 6*
