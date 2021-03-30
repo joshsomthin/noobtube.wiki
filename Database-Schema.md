@@ -11,7 +11,18 @@
 
 * User can have many Videos
 * User can have many Likes
-* User can have leave many Comments
+* User can have many Subscribes
+
+## Subscribe
+
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| subscriberUser_id | integer | not null, foreign key(user.id) |
+| channelUser_id | integer | not null, foreign key(user.id) |
+| createdAt | datetime 	| not null |
+| updatedAt | datetime 	| not null |
+
 
 ## Videos
 
@@ -20,7 +31,7 @@
 | id | integer | not null, primary key |
 | title | string | not null |
 | thumbnail | string | not null|
-| user_id | integer | not null, foreign key (user.id) |
+| channel_id | integer | not null, foreign key (channel.id) |
 | game_id | integer | not null, foreign key (game.id) |
 | views | integer | not null |
 | createdAt | datetime 	| not null |
@@ -37,6 +48,7 @@
 | id | integer | not null, primary key|
 | game | string | not null |
 | tags | string | not null |
+
 
 * Game can have many Videos
 * Games can have many Game Tags
@@ -65,6 +77,7 @@
 | video_id | integer | not null foreign key(video.id)|
 | user_id | integer | not null foreign key(user.id) |
 
+
 * Likes belong to one user
 * Likes belongs to one video
 
@@ -75,6 +88,7 @@
 | id | integer | not null, primary key|
 | tags | string | not null|
 
+
 * Tags can have many Game Tags
 
 ## Game Tags
@@ -84,6 +98,7 @@
 | id | integer | not null, primary key|
 | game_id | integer | not null, foreign key(game.id)|
 | tag_id | integer | not null, foreign key(tag.id)|
+
 
 * Game Tags has one game
 * Game Tags has one tag
