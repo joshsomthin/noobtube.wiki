@@ -4,7 +4,7 @@
 ## Login
  - As a user, I want to be able to login to noobtube, so I can view my subscriptions for the channels I follow.
  - *Expected completion day - Day 1*
-## Home
+## Home/Search by game/genre
  - As a user, I want to be able to view the home page of noobtube and view videos under different genres of games.
  - *Expected completion day - Day 3*
 ## Videos
