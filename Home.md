@@ -1,6 +1,6 @@
 Welcome to NoobTube, a YouTube clone focused on providing video game video content.
 
-# [Feature List](./feature-list)
+# [Feature List](./MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
 # [User Stories and Acceptance Criteria](./user-stories)
