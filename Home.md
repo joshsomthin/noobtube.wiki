@@ -3,10 +3,7 @@ Welcome to NoobTube, a YouTube clone focused on providing video game video conte
 # [Feature List](./MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
-# [User Stories and Acceptance Criteria](./user-stories)
-List of user stories for each feature and their respective acceptance criteria
-
-# [Database Schema](./database-schema)
+# [Database Schema](./Database-Schema)
 Schema of the PostgresQL database
 
 # [API Documentation](./api-documentation)
